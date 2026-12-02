@@ -1,0 +1,27 @@
+Item,Designator,Qty,Value,Description,Manufacturer,MPN,Package,Layer,Function,Proto_USD,Proto_INR,Vol5k_USD
+1,U1,1,ESP32-S3-WROOM-1-N16R8,"Wi-Fi 4 & BLE 5.0 Dual-Core 240MHz MCU, 16MB Flash, 8MB Octal PSRAM, TWAI CAN 2.0B",Espressif Systems,ESP32-S3-WROOM-1-N16R8,SMD-41,F.Cu,Primary System Brain & Wireless/CAN Master,$4.50,₹378,$2.80
+2,U2,1,SIM7672S,"4G LTE Cat-1 Modem with IMS VoLTE, SMS, Data & Integrated GNSS",SIMCom Wireless,SIM7672S,LGA-80,F.Cu,"Cellular Connectivity, VoLTE SOS & GNSS",$11.00,₹924,$7.50
+3,J1,1,Nano-SIM Socket,Push-Pull SMT Nano-SIM Card Receptacle,Molex,105133-0011,SMD,F.Cu,Physical Nano-SIM Interface,$0.85,₹71,$0.40
+4,U3,1,ES8388,24-Bit Low-Power Stereo Audio ADC/DAC Codec + Headphone Amp,Everest Semi,ES8388,QFN-32,F.Cu,Headset Audio Codec,$1.20,₹101,$0.70
+5,U4,1,MAX98357AETE+,Mono 3.2W Class-D I2S Audio Amplifier,Analog Devices,MAX98357AETE+,TQFN-16,F.Cu,Micro-Speaker Amplifier,$1.10,₹92,$0.55
+6,U5,1,BQ24075RGTR,1.5A Dynamic Power-Path Li-Po Battery Charger,Texas Instruments,BQ24075RGTR,VQFN-16,F.Cu,USB/Dock Power-Path Charger,$1.80,₹151,$0.95
+7,U6,1,MAX17048G+T10,1-Cell ModelGauge Li-Po Fuel Gauge,Analog Devices,MAX17048G+T10,TDFN-8,F.Cu,Battery State-of-Charge Telemetry,$1.40,₹118,$0.80
+8,U7,1,ATECC608A-MAHDA-T,ECDSA P-256 Hardware Cryptographic Co-Processor,Microchip,ATECC608A-MAHDA-T,UDFN-8,F.Cu,UPI Circle Mandate & VPC Key Vault,$1.30,₹109,$0.75
+9,U8,1,DRV2605LDGSR,Smart-Loop LRA Haptic Driver with Waveform ROM,Texas Instruments,DRV2605LDGSR,VSSOP-10,F.Cu,Tactile Feedback Controller,$1.50,₹126,$0.85
+10,U9,1,LSM6DSOXTR,6-Axis IMU (3D Accel + 3D Gyro) with MLC,STMicroelectronics,LSM6DSOXTR,LGA-14,F.Cu,Tilt-Steer Robotics & Fall Detection,$2.20,₹185,$1.20
+11,U10,1,CSNP16GCR01-AOW,16 GB Industrial SD-NAND Flash (1-Bit SDIO 40MHz),MK-NAND,CSNP16GCR01-AOW,WSON-8,F.Cu,150+ Hour Encrypted Audio Buffer,$4.00,₹336,$2.60
+12,U11,1,TPS62160DGKR,3.3V @ 1.0A High-Efficiency Synchronous Buck,Texas Instruments,TPS62160DGKR,VSSOP-8,F.Cu,System 3.3V Rail,$1.10,₹92,$0.48
+13,U12,1,TPS62088YFPR,3.8V @ 3.0A Peak Synchronous Buck,Texas Instruments,TPS62088YFPR,DSBGA-6,F.Cu,Cellular Modem Burst Supply,$1.20,₹101,$0.52
+14,U13,1,TLV73328PDBVR,2.8V 300mA Ultra-Low-Noise LDO,Texas Instruments,TLV73328PDBVR,SOT-23-5,F.Cu,Clean Camera/Audio Analog Rail,$0.40,₹34,$0.16
+15,U14,1,TPS2051BDBVR,500mA Current-Limited Power-Distribution Switch,Texas Instruments,TPS2051BDBVR,SOT-23-5,F.Cu,Short-Circuit Protection for +3V3_POGO,$0.65,₹55,$0.28
+16,U15,1,USBLC6-4SC6,4-Channel 17V Ultra-Low-Cap (+/-15kV) TVS ESD Array,STMicroelectronics,USBLC6-4SC6,SOT-23-6,F.Cu,ESD Clamping for Pogo Pads TP2..TP5,$0.45,₹38,$0.18
+17,"C_BULK1,2",2,220uF 6.3V POSCAP,Low-ESR (<35mOhm) Conductive Polymer Tantalum Cap,Panasonic,6TPB220M,EIA-3528,F.Cu,2.5A LTE TX Surge Reservoir (440uF Total),$1.80,₹151,$0.80
+18,CAM1,1,OV2640-V24-MACRO,2MP CMOS Camera with 18cm Macro Lens (UXGA 1600x1200),OmniVision,OV2640-V24-MACRO,24P FPC,B.Cu,Canteen UPI QR & Home Circuit/Homework AI,$3.50,₹294,$2.10
+19,"MIC1,2",2,ICS-43434,Digital I2S Bottom-Port Omnidirectional MEMS Mic,TDK InvenSense,ICS-43434,LGA-5,F.Cu,31.2mm Spatial Dipole Noise-Canceling Array,$2.40,₹202,$1.30
+20,SPK1,1,AS01308MR-R,8-Ohm 1.0W Micro Magnetic Speaker,PUI Audio,AS01308MR-R,SMD,B.Cu,Voice Prompts & SOS Siren,$1.50,₹126,$0.75
+21,MOT1,1,VG1040003D,205Hz Rectangular Linear Resonant Actuator (LRA),Vybronics,VG1040003D,SMD,B.Cu,Tri-Modal Tactile Haptics,$1.60,₹134,$0.85
+22,BT1,1,LP353037-3C,500mAh 3.7V 3C Li-Po Cell (>=3.5A PCM) in Cutout,EEMB / JHY,LP353037-3C,Cutout,Internal,36h Standby / 12.5h Recording Battery,$3.20,₹269,$1.80
+23,"MAG1,2",2,D41-N52,4.0x1.5mm Neodymium N52 Alignment Magnets (N-Up/S-Up),K&J Magnetics,D41-N52,Pocket,B.Cu,Reverse-Polarity Keyed Magnetic Pogo Snap,$0.60,₹50,$0.22
+24,J_POGO1,1,858-22-006-30-001101,"6-Pin Spring-Loaded Pogo Strip (2.0mm Pitch, Carrier)",Mill-Max,858-22-006-30-001101,SMD-6P,Dock,Mating Connector on Carrier Cube / Display,$2.80,₹235,$1.35
+25,U16,1,SN65HVD230DR,3.3V CAN 2.0B Differential Transceiver (Carrier),Texas Instruments,SN65HVD230DR,SOIC-8,Dock,ESP32-S3 TWAI to LUXROBO MODI+ CAN Bridge,$0.95,₹80,$0.42
+26,U17,1,CH32V003F4P6,32-Bit RISC-V Slave MCU (Custom STEM Blocks),WCH,CH32V003F4P6,TSSOP-20,Blocks,₹120 Open-Source Student Activity Blocks,$0.20,₹17,$0.12
